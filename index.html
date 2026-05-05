@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Alumno {
+            constructor(nom,ape,edad,calle,num,pobl){
+                this.nombre = nom;
+                this.apellidos = ape;
+                this.edad = edad;
+                this.domicilio = {
+                    calle: calle,
+                    numero: num,
+                    poblacion: pobl
+                };
+            }
+            saludar(){
+                alert("Hola me llamo " + this.nombre + " " + this.apellidos + " Mi pueblo es " + this.domicilio.poblacion);
+            }
+        }
+        let pepe = new Alumno("pepe", "Lopez", 23, "norte", 3, "Alcazar");
+        let maria = new Alumno("Maria", "Gonzalez", 23);
+        pepe.saludar();
+        maria.saludar();
+
+
+        let alumno1 = {
+            Nombre: "Carlos",
+            apellidos: "Navarro",
+            edad: 21,
+            domicilio: {
+                calle: "norte",
+                numero: 22,
+                poblacion: "Alcazar"
+            }, 
+            saludar: function(){
+                alert("Hola! me llamo " + this.Nombre)
+            }
+        }
+        let alumno2 = {
+            Nombre: "Maria",
+            apellidos: "Perez",
+            edad: 24,
+            domicilio: {
+                calle: "mediodia",
+                numero: "26",
+                poblacion: "Villafranca de los caballeros"
+            },
+            saludar: function(){
+                alert("Hola! me llamo " + this.Nombre)
+            }
+        }
+
+        alumno1.saludar(); 
+        alumno2.saludar();
+
+        console.log(alumno1.domicilio.poblacion);
+        console.log(alumno2.Nombre + " " + alumno2.apellidos);
+    </script>
+</body>
+</html>
